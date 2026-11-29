@@ -32,11 +32,13 @@
 .discount {
     position: absolute;
     top: 12px;
-    left: 12px;
-    background: #b18a55;
+    right: 8px;
+    background: black;
     color: white;
+    border-radius: 5px;
     padding: 7px 12px;
     font-size: 12px;
+    font-weight: 700;
     z-index: 1;
 }
 
@@ -79,14 +81,25 @@
 }
 
 .product-info button {
-    width: 100%;
+    /* width: 100%;
     margin-top: auto;
     padding: 11px 12px;
     background: #222;
     color: #fff;
     border: none;
     cursor: pointer;
-    transition: background 0.2s ease;
+    transition: background 0.2s ease; */
+
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: black;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .product-info button:hover {

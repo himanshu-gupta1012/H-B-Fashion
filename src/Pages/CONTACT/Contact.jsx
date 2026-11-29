@@ -1,4 +1,5 @@
 // import React from 'react'
+import '../CONTACT/Contact.css'
 
 const Contact = () => {
   return (

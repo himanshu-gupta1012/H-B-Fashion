@@ -32,9 +32,16 @@
 }
 
 .men-hero-content > p:first-child {
-    letter-spacing: 3px;
+    /* letter-spacing: 3px;
     font-size: 13px;
-    margin-bottom: 12px;
+    margin-bottom: 12px; */
+
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: #dceaff;
 }
 
 .men-hero-content h1 {
@@ -64,6 +71,7 @@
     color: white;
     letter-spacing: 1px;
     transition: 0.3s;
+    border-radius: 5px;
 }
 
 .men-hero-content button:hover {
@@ -95,9 +103,13 @@
 }
 
 .men-filter-buttons button {
-    padding: 10px 22px;
+    padding: 11px 25px;
+    border: 1px solid #d9e2f0;
     background: white;
-    border: 1px solid #ddd;
+    color: #10264F;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
     transition: 0.3s;
 }

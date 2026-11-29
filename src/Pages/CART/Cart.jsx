@@ -1,8 +1,8 @@
 import { useContext } from 'react';
-import { CartContext } from '../Context/CartContext';
+import { CartContext } from '../../Context/CartContext';
 import { useNavigate } from 'react-router-dom';
 
-import './Cart.css';
+import '../CART/Cart.css';
 
 const Cart = () => {
 

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './Women.css'
+import '../WOMEN/Women.css'
 
 const Women = () => {
 
@@ -129,7 +129,8 @@ const Women = () => {
             {/* Hero Section */}
             <section className="women-hero">
                 <div className="women-hero-content">
-                    <span>NEW COLLECTION 2026</span>
+                    <span>H&B FASHION COLLECTION</span>
+                    <h1>WOMEN'S STYLE</h1>
                     <h1>Discover Your Style</h1>
                     <p>
                         Explore the latest women's fashion

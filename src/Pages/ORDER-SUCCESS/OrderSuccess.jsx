@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { FaCheckCircle } from 'react-icons/fa';
-import './OrderSuccess.css';
+import '../ORDER-SUCCESS/OrderSuccess.css';
 
 const OrderSuccess = () => {
     const navigate = useNavigate();

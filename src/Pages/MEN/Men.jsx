@@ -1,7 +1,6 @@
-
-import './Men.css';
+import '../MEN/Men.css';
 import { useState } from 'react';
-import Productcard from '../Components/Productcard';
+import Productcard from '../../Components/Productcard';
 
 const Men = () => {
 
@@ -16,7 +15,7 @@ const Men = () => {
             price: 799,
             oldPrice: 999,
             discount: "-20%",
-            image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+            image: "/images/mentshirt1.png"
         },
         {
             id: 102,
@@ -25,7 +24,7 @@ const Men = () => {
             price: 1299,
             oldPrice: 1499,
             discount: "-15%",
-            image: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menjeans1.png"
         },
         {
             id: 103,
@@ -34,7 +33,7 @@ const Men = () => {
             price: 999,
             oldPrice: 1299,
             discount: "-23%",
-            image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menshirt1.png"
         },
         {
             id: 104,
@@ -43,7 +42,7 @@ const Men = () => {
             price: 1899,
             oldPrice: 2299,
             discount: "-17%",
-            image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menjacket1.png"
         },
         {
             id: 105,
@@ -52,7 +51,7 @@ const Men = () => {
             price: 699,
             oldPrice: 899,
             discount: "-22%",
-            image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=600&q=80"
+            image: "/images/mentshirt2.png"
         },
         {
             id: 106,
@@ -61,7 +60,7 @@ const Men = () => {
             price: 1399,
             oldPrice: 1699,
             discount: "-18%",
-            image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menjeans2.png"
         },
         {
             id: 107,
@@ -70,7 +69,7 @@ const Men = () => {
             price: 1199,
             oldPrice: 1499,
             discount: "-20%",
-            image: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menshirt2.png"
         },
         {
             id: 108,
@@ -79,7 +78,7 @@ const Men = () => {
             price: 2199,
             oldPrice: 2599,
             discount: "-15%",
-            image: "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menjacket2.png"
         }
     ];
 
@@ -120,7 +119,7 @@ const Men = () => {
                 <h2>Men's Collection</h2>
 
                 <div className="men-filter-buttons">
-                    {['All', 'T-Shirts', 'Shirts', 'Jeans', 'Jackets'].map((category) => (
+                    {['All', 'T-Shirts', 'Shirts', 'Jeans', 'Jackets', 'Shoes'].map((category) => (
                         <button
                             key={category}
                             className={selectedCategory === category ? 'active' : ''}

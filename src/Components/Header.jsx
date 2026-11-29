@@ -39,8 +39,8 @@ const Header = () => {
                     <NavLink to="/">Home</NavLink>
                     <NavLink to="/men">Men</NavLink>
                     <NavLink to="/women">Women</NavLink>
-                    <NavLink to="/new-arrivals">New Arrivals</NavLink>
-                    <NavLink to="/footwear">Footwear</NavLink>
+                    <NavLink to="/accessories">Accessories</NavLink>
+                    <NavLink to="/shoes">Shoes</NavLink>
                     <NavLink to="/contact">Contact</NavLink>
                 </nav>
 

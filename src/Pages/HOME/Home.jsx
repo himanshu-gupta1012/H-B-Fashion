@@ -1,5 +1,6 @@
-import './Home.css';
-import Productcard from '../Components/Productcard';
+import '../HOME/Home.css';
+import Productcard from '../../Components/Productcard';
+import { useNavigate } from 'react-router-dom';
 
 const Home = () => {
 
@@ -11,7 +12,7 @@ const Home = () => {
             price: 799,
             oldPrice: 999,
             discount: "-20%",
-            image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+            image: "/images/mentshirt1.png"
         },
         {
             id: 2,
@@ -20,7 +21,7 @@ const Home = () => {
             price: 1299,
             oldPrice: 1499,
             discount: "-15%",
-            image: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+            image: "/images/menjeans1.png"
         },
         {
             id: 3,
@@ -29,7 +30,7 @@ const Home = () => {
             price: 1499,
             oldPrice: 1999,
             discount: "-25%",
-            image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80"
+            image: "/images/dress.png"
         },
         {
             id: 4,
@@ -38,9 +39,19 @@ const Home = () => {
             price: 1799,
             oldPrice: 1999,
             discount: "-10%",
-            image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+            image: "/images/shoes.png"
         }
     ];
+
+    const navigate = useNavigate()
+
+    const openMen = () => {
+        navigate('/men')
+    }
+
+    const openWomen = () => {
+            navigate('/women')
+        }
 
     return (
         <div className="home">
@@ -80,23 +91,23 @@ const Home = () => {
                 <div className="categories-container">
 
                     <div className="category-card">
-                        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=600&q=80" alt="Men Fashion" />
+                        <img src="/images/menimg.png" alt="Men Fashion" />
                         <div className="category-content">
                             <h3>Men</h3>
-                            <button>SHOP NOW</button>
+                            <button onClick={openMen}>SHOP NOW</button>
                         </div>
                     </div>
 
                     <div className="category-card">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Women Fashion" />
+                        <img src="/images/womenimg.png" alt="Women Fashion" />
                         <div className="category-content">
                             <h3>Women</h3>
-                            <button>SHOP NOW</button>
+                            <button onClick={openWomen}>SHOP NOW</button>
                         </div>
                     </div>
 
                     <div className="category-card">
-                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Accessories" />
+                        <img src="\images\acceesories.png" alt="Accessories" />
                         <div className="category-content">
                             <h3>Accessories</h3>
                             <button>SHOP NOW</button>
@@ -104,7 +115,7 @@ const Home = () => {
                     </div>
 
                     <div className="category-card">
-                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Footwear" />
+                        <img src="\images\shoes.png" alt="Footwear" />
                         <div className="category-content">
                             <h3>Footwear</h3>
                             <button>SHOP NOW</button>

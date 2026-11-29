@@ -1,6 +1,6 @@
 import { useContext, useState } from 'react';
-import { CartContext } from '../Context/CartContext';
-import './Checkout.css';
+import { CartContext } from '../../Context/CartContext';
+import '../CHECKOUT/Checkout.css';
 import { useNavigate } from 'react-router-dom';
 
 const Checkout = () => {
