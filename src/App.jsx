@@ -11,8 +11,7 @@ import Signup from './Pages/SIGNUP/Signup';
 import Men from './Pages/MEN/Men';
 import Women from './Pages/WOMEN/Women';
 import Shoes from './Pages/SHOES/Shoes';
-// import Footwear from './Pages/Footwear';
-import Accessories from './Pages/Accessories/Accessories';
+import Accessories from './Pages/ACCESSORIES/Accessories';
 import Contact from './Pages/CONTACT/Contact';
 
 const App = () => {

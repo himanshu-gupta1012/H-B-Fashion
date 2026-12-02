@@ -19,15 +19,24 @@ const Men = () => {
         },
         {
             id: 102,
+            name: "Teal & Beige Plaid Shirt with White Jeans",
+            category: "Combo",
+            price: 1299,
+            oldPrice: 1499,
+            discount: "-13%",
+            image: "/images/mencombo1.png"
+        },
+        {
+            id: 103,
             name: "Premium Denim Jeans",
             category: "Jeans",
             price: 1299,
             oldPrice: 1499,
-            discount: "-15%",
+            discount: "-13%",
             image: "/images/menjeans1.png"
         },
         {
-            id: 103,
+            id: 104,
             name: "Casual White Shirt",
             category: "Shirts",
             price: 999,
@@ -36,7 +45,7 @@ const Men = () => {
             image: "/images/menshirt1.png"
         },
         {
-            id: 104,
+            id: 105,
             name: "Men's Casual Jacket",
             category: "Jackets",
             price: 1899,
@@ -45,7 +54,16 @@ const Men = () => {
             image: "/images/menjacket1.png"
         },
         {
-            id: 105,
+            id: 106,
+            name: "Premium Brown & White Sneakers",
+            category: "Shoes",
+            price: 1899,
+            oldPrice: 2299,
+            discount: "-17%",
+            image: "/images/menshoes1.png"
+        },
+        {
+            id: 107,
             name: "Black Basic T-Shirt",
             category: "T-Shirts",
             price: 699,
@@ -54,7 +72,7 @@ const Men = () => {
             image: "/images/mentshirt2.png"
         },
         {
-            id: 106,
+            id: 108,
             name: "Slim Fit Blue Jeans",
             category: "Jeans",
             price: 1399,
@@ -63,7 +81,7 @@ const Men = () => {
             image: "/images/menjeans2.png"
         },
         {
-            id: 107,
+            id: 109,
             name: "Premium Formal Shirt",
             category: "Shirts",
             price: 1199,
@@ -72,13 +90,31 @@ const Men = () => {
             image: "/images/menshirt2.png"
         },
         {
-            id: 108,
+            id: 110,
             name: "Winter Denim Jacket",
             category: "Jackets",
             price: 2199,
             oldPrice: 2599,
             discount: "-15%",
             image: "/images/menjacket2.png"
+        },
+        {
+            id: 111,
+            name: "Blue & White High-Top Sneakers",
+            category: "Shoes",
+            price: 2199,
+            oldPrice: 2599,
+            discount: "-15%",
+            image: "/images/menshoes2.png"
+        },
+        {
+            id: 112,
+            name: "Brown Ribbed Polo T-Shirt & Beige Trouser Outfit",
+            category: "Combo",
+            price: 2999,
+            oldPrice: 3499,
+            discount: "-14%",
+            image: "/images/mencombo2.png"
         }
     ];
 
@@ -119,7 +155,7 @@ const Men = () => {
                 <h2>Men's Collection</h2>
 
                 <div className="men-filter-buttons">
-                    {['All', 'T-Shirts', 'Shirts', 'Jeans', 'Jackets', 'Shoes'].map((category) => (
+                    {['All', 'T-Shirts', 'Shirts', 'Jeans', 'Jackets', 'Combo', 'Shoes'].map((category) => (
                         <button
                             key={category}
                             className={selectedCategory === category ? 'active' : ''}

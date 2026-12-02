@@ -1,5 +1,4 @@
 // import React from 'react'
-import '../ACCESSORIES/Accessories.css'
 
 const Accessories = () => {
   return (

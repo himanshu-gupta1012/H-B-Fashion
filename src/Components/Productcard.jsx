@@ -1,4 +1,3 @@
-
 import './Productcard.css';
 
 import { useContext } from 'react';
