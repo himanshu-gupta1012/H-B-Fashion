@@ -19,7 +19,7 @@ const Men = () => {
         },
         {
             id: 102,
-            name: "Teal & Beige Plaid Shirt with White Jeans",
+            name: "Shirt & White Jeans",
             category: "Combo",
             price: 1299,
             oldPrice: 1499,
@@ -28,7 +28,7 @@ const Men = () => {
         },
         {
             id: 103,
-            name: "Premium Denim Jeans",
+            name: "Casual Denim Jeans",
             category: "Jeans",
             price: 1299,
             oldPrice: 1499,
@@ -46,7 +46,7 @@ const Men = () => {
         },
         {
             id: 105,
-            name: "Men's Casual Jacket",
+            name: "Premium Men's Casual Jacket",
             category: "Jackets",
             price: 1899,
             oldPrice: 2299,
@@ -100,7 +100,7 @@ const Men = () => {
         },
         {
             id: 111,
-            name: "Blue & White High-Top Sneakers",
+            name: "Premium Blue & White High-Top Sneakers",
             category: "Shoes",
             price: 2199,
             oldPrice: 2599,

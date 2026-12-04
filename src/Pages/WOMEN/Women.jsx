@@ -1,9 +1,10 @@
-import { useState } from 'react'
-import '../WOMEN/Women.css'
+import { useState } from 'react';
+import '../WOMEN/Women.css';
+import Productcard from '../../Components/Productcard';
 
 const Women = () => {
 
-    const [activeCategory, setActiveCategory] = useState('All')
+    const [activeCategory, setActiveCategory] = useState('All');
 
     const categories = [
         'All',
@@ -14,138 +15,187 @@ const Women = () => {
         'Blazar',
         'Lehenga',
         'Shoes'
-    ]
+    ];
 
     const products = [
         {
             id: 1,
             name: 'Elegant Floral Dress',
-            price: 1499,
             category: 'Dresses',
+            price: 1499,
+            oldPrice: 1999,
+            discount: '-25%',
             image: '/images/dress1.png'
         },
         {
             id: 2,
             name: 'Casual White Top',
-            price: 899,
             category: 'Tops',
+            price: 899,
+            oldPrice: 1199,
+            discount: '-25%',
             image: '/images/top1.png'
         },
         {
             id: 3,
             name: 'Classic Blue Jeans',
-            price: 1299,
             category: 'Jeans',
+            price: 1299,
+            oldPrice: 1999,
+            discount: '-35%',
             image: '/images/jeans1.png'
         },
         {
             id: 4,
             name: 'Traditional Blue Kurti',
-            price: 1099,
             category: 'Kurtis',
+            price: 1099,
+            oldPrice: 1599,
+            discount: '-31%',
             image: '/images/kurti1.png'
         },
         {
             id: 5,
             name: 'Casual White Top',
-            price: 799,
             category: 'Tops',
+            price: 799,
+            oldPrice: 999,
+            discount: '-20%',
             image: '/images/top2.png'
         },
         {
             id: 6,
             name: 'Casual Pink Shoes',
-            price: 799,
             category: 'Shoes',
+            price: 799,
+            oldPrice: 999,
+            discount: '-20%',
             image: '/images/shoes1.png'
         },
         {
             id: 7,
             name: 'Casual OffWhite Blazzer',
-            price: 1999,
             category: 'Blazar',
+            price: 1999,
+            oldPrice: 2499,
+            discount: '-20%',
             image: '/images/blazzer1.png'
         },
         {
             id: 8,
             name: 'Lavendar Floral Dress',
-            price: 1999,
             category: 'Dresses',
+            price: 1999,
+            oldPrice: 2499,
+            discount: '-20%',
             image: '/images/dress2.png'
         },
         {
             id: 9,
             name: 'Casual Maroon Blazzer',
-            price: 2499,
             category: 'Blazar',
+            price: 2499,
+            oldPrice: 2999,
+            discount: '-17%',
             image: '/images/blazzer2.png'
         },
         {
             id: 10,
             name: 'Lavender Bridal Lehenga',
-            price: 9999,
             category: 'Lehenga',
+            price: 9999,
+            oldPrice: 11999,
+            discount: '-17%',
             image: '/images/lehenga1.png'
         },
         {
             id: 11,
             name: 'Black Baggy Jeans',
-            price: 1199,
             category: 'Jeans',
+            price: 1199,
+            oldPrice: 1999,
+            discount: '-40%',
             image: '/images/jeans2.png'
         },
         {
             id: 12,
-            name: 'Traditional Maroon Kurti',
-            price: 1199,
+            name: 'Traditional Red Kurti',
             category: 'Kurtis',
+            price: 1199,
+            oldPrice: 2999,
+            discount: '-60%',
             image: '/images/kurti2.png'
         },
         {
             id: 13,
             name: 'Blush Pink Bridal Lehenga',
-            price: 14999,
             category: 'Lehenga',
+            price: 14999,
+            oldPrice: 19999,
+            discount: '-25%',
             image: '/images/lehenga2.png'
         },
         {
             id: 14,
-            name: 'Royal Burgundy Butterfly Sneakers',
-            price: 999,
+            name: 'Royal Butterfly Shoes',
             category: 'Shoes',
+            price: 1499,
+            oldPrice: 2999,
+            discount: '-50%',
             image: '/images/shoes2.png'
         }
-    ]
+    ];
 
-    const filteredProducts = activeCategory === 'All'
-        ? products
-        : products.filter(
-            product => product.category === activeCategory
-        )
+    const filteredProducts = products.filter((product) => {
+        return activeCategory === 'All' ||
+            product.category === activeCategory;
+    });
 
     return (
         <div className="women-page">
 
-            {/* Hero Section */}
+            {/* Women Hero Section */}
             <section className="women-hero">
                 <div className="women-hero-content">
-                    <span>H&B FASHION COLLECTION</span>
-                    <h1>WOMEN'S STYLE</h1>
-                    <h1>Discover Your Style</h1>
+
+                    <p>H&B FASHION COLLECTION</p>
+
+                    <h1>
+                        WOMEN'S <span>STYLE</span>
+                    </h1>
+
+                    <h3>Discover Your Style</h3>
+
                     <p>
-                        Explore the latest women's fashion
-                        and redefine your everyday look.
+                        Explore the latest trends in women's fashion.
                     </p>
-                    <button>Shop Collection</button>
+
+                    <button
+                        onClick={() =>
+                            document.getElementById('women-products')
+                                .scrollIntoView({
+                                    behavior: 'smooth'
+                                })
+                        }
+                    >
+                        SHOP COLLECTION
+                    </button>
+
                 </div>
             </section>
 
-            {/* Category Section */}
+            {/* Women Categories */}
             <section className="women-categories">
-                <h2>Shop By Category</h2>
 
-                <div className="women-category-list">
-                    {categories.map(category => (
+                <p className="women-subtitle">
+                    EXPLORE YOUR STYLE
+                </p>
+
+                <h2>Women's Collection</h2>
+
+                <div className="women-filter-buttons">
+
+                    {categories.map((category) => (
                         <button
                             key={category}
                             className={
@@ -158,44 +208,47 @@ const Women = () => {
                             {category}
                         </button>
                     ))}
+
                 </div>
             </section>
 
-            {/* Products Section */}
-            <section className="women-products">
+            {/* Women Products Section */}
+            <section
+                className="women-products-section"
+                id="women-products"
+            >
 
                 <div className="women-products-heading">
+
                     <div>
-                        <h2>Women's Collection</h2>
-                        <p>Explore our latest fashion picks</p>
+                        <h2>Shop Women's Fashion</h2>
+
+                        <p>
+                            {filteredProducts.length} Trending Products Available
+                        </p>
                     </div>
+
                 </div>
 
-                <div className="women-product-grid">
-                    {filteredProducts.map(product => (
-                        <div className="women-product-card" key={product.id}>
+                <div className="women-products-container">
 
-                            <div className="women-product-image">
-                                <img
-                                    src={product.image}
-                                    alt={product.name}
-                                />
-                            </div>
+                    {filteredProducts.length > 0 ? (
+                        filteredProducts.map((product) => (
+                            <Productcard
+                                key={product.id}
+                                product={product}
+                            />
+                        ))
+                    ) : (
+                        <p>No products found.</p>
+                    )}
 
-                            <div className="women-product-info">
-                                <h3>{product.name}</h3>
-                                <p>₹{product.price}</p>
-                                <button>Add To Cart</button>
-                            </div>
-
-                        </div>
-                    ))}
                 </div>
 
             </section>
 
         </div>
-    )
-}
+    );
+};
 
-export default Women
+export default Women;

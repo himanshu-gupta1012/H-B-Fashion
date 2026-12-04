@@ -10,10 +10,9 @@
 
     background:
         linear-gradient(
-            to right,
-            rgba(0, 0, 0, 0.50),
-            rgba(0, 0, 0, 0.15)
-        ),
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ),
         url('/images/mens-banner.jpeg');
 
     background-size: 100% auto;
@@ -41,7 +40,6 @@
     letter-spacing: 3px;
     font-weight: 600;
     margin-bottom: 18px;
-    color: #dceaff;
 }
 
 .men-hero-content h1 {
@@ -187,7 +185,7 @@
 
 @media (max-width: 450px) {
     .men-products-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .men-products-heading {

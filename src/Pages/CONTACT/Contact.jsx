@@ -1,12 +1,110 @@
-// import React from 'react'
-import '../CONTACT/Contact.css'
+// import React from "react";
+import "./Contact.css";
+import { FaLocationDot } from "react-icons/fa6";
+import { FaEnvelope } from "react-icons/fa";
+import { FaPhone } from "react-icons/fa";
 
 const Contact = () => {
-  return (
-    <div>
-        <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur ipsum voluptatum neque adipisci explicabo quis rem assumenda cumque eligendi natus? Enim harum quas saepe impedit esse sapiente, modi cumque, quasi rem laudantium exercitationem facilis culpa vitae explicabo. Necessitatibus quam excepturi laborum sed ex odit corrupti aut deleniti totam nesciunt odio rem facilis accusamus itaque dolorum cupiditate hic sit sint veritatis, numquam harum consequuntur commodi! Iusto voluptatum ad culpa. Saepe obcaecati qui alias laborum doloribus sapiente neque quasi, suscipit nemo consequuntur animi rerum nostrum culpa veritatis excepturi placeat aut ea sint dignissimos quod commodi, natus pariatur. Magni consequuntur repudiandae facilis delectus non voluptate nisi unde, minima dolor aliquid quo! Iure debitis corrupti odit vel voluptas consequatur nisi illum laboriosam tenetur atque! Quam accusamus sequi nemo quo tempora, itaque corrupti minima commodi neque omnis fuga suscipit nesciunt amet numquam, asperiores corporis labore natus laudantium! Dolorum, ducimus facere. Aliquid vel saepe possimus pariatur distinctio sapiente architecto! Quis, nesciunt, repellendus quia aut soluta non quaerat animi ut ratione dolore, earum harum? Sed numquam amet suscipit veritatis, eaque distinctio, dicta molestias voluptates in rerum omnis magnam placeat enim nam ipsa molestiae reiciendis, alias reprehenderit a eum sit sint. Facilis, deleniti ad fuga molestiae quaerat voluptatum deserunt officia necessitatibus est autem blanditiis inventore maxime cum sit nam quod, possimus nobis temporibus aspernatur ea similique cumque odio. Accusamus, quo corporis suscipit cupiditate laudantium, quisquam quis, temporibus tempore aspernatur cumque facere similique nemo! Optio a quisquam doloribus nobis, aut nemo perspiciatis in sed inventore voluptatem illo qui iure. Voluptas laudantium commodi, dolorum reiciendis odio earum tenetur ipsum voluptates sequi neque omnis quae eveniet eum eligendi harum? Aut, amet? Obcaecati sed animi temporibus ea! Iusto et rerum facilis enim porro, omnis placeat eos voluptatum quae neque reiciendis aperiam quidem cumque nihil doloremque velit mollitia unde tempora. Tempora quisquam rem ipsam voluptatum. Neque placeat atque veniam ipsum, eius provident magni sed quis distinctio voluptatibus sequi molestias dolores, eaque explicabo ut. Libero totam dolore quos velit accusantium possimus molestias, ex reprehenderit distinctio esse maxime magnam, earum, asperiores non ab perferendis quidem excepturi vitae et. Culpa deleniti blanditiis molestiae neque suscipit animi minima officia doloribus nobis! Ipsa quod corporis soluta. Cumque, debitis earum sapiente temporibus reiciendis ratione quis cum hic beatae perspiciatis repudiandae nulla esse accusamus doloribus quibusdam tempora ipsam consequatur sunt dolorum deleniti nemo velit excepturi laudantium quam? Rem recusandae laborum facilis, dignissimos placeat deleniti voluptatibus beatae sapiente assumenda repudiandae illum harum consequuntur eum similique officiis perspiciatis debitis error neque consectetur porro iste ullam. Hic commodi eum harum a vel ex fuga sapiente ipsam repellat ab! Architecto iste laborum, magni at ipsum esse, voluptates est, quis omnis quisquam suscipit. Doloremque, voluptate! Blanditiis error amet, dignissimos sit, cum perspiciatis pariatur natus nam possimus suscipit officia cumque accusantium explicabo veniam laboriosam, tempore rem quasi! Assumenda molestias suscipit ea odio ex, illo veniam obcaecati, praesentium facilis, quod cupiditate repellendus nisi? Soluta impedit, quo non temporibus voluptatum saepe. Saepe magnam dolorum, aliquid animi cupiditate labore enim facere, mollitia repudiandae modi possimus expedita doloribus nisi est?</h1>
-    </div>
-  )
-}
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    alert("Thank you! Your message has been submitted.");
+    e.target.reset();
+  };
 
-export default Contact
+  return (
+    <div className="contact-page">
+      {/* Hero Section */}
+      <section className="contact-hero">
+        <p>WE ARE HERE TO HELP</p>
+        <h1>Contact <span>Us</span></h1>
+        <h3>Have a question? We'd love to hear from you.</h3>
+      </section>
+
+      {/* Contact Content */}
+      <section className="contact-container">
+        <div className="contact-info">
+          <h2>Get in Touch</h2>
+          <p className="contact-description">
+            Whether you have a question about our products,
+            orders or anything else, our team is ready to help.
+          </p>
+
+          <div className="contact-info-card">
+            <div className="contact-icon"><FaEnvelope /></div>
+            <div>
+              <h3>Email Us</h3>
+              <p>support@hbfashion.com</p>
+            </div>
+          </div>
+
+          <div className="contact-info-card">
+            <div className="contact-icon"><FaPhone /></div>
+            <div>
+              <h3>Call Us</h3>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+
+          <div className="contact-info-card">
+            <div className="contact-icon"><FaLocationDot /></div>
+            <div>
+              <h3>Visit Us</h3>
+              <p>Lucknow, Uttar Pradesh, India</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Contact Form */}
+        <div className="contact-form-box">
+          <h2>Send Us a Message</h2>
+
+          <form onSubmit={handleSubmit}>
+            <div className="contact-form-row">
+              <div className="contact-input-group">
+                <label>Your Name</label>
+                <input
+                  type="text"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div className="contact-input-group">
+                <label>Email Address</label>
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="contact-input-group">
+              <label>Subject</label>
+              <input
+                type="text"
+                placeholder="What is this about?"
+                required
+              />
+            </div>
+
+            <div className="contact-input-group">
+              <label>Your Message</label>
+              <textarea
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Contact;

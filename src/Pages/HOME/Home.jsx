@@ -16,15 +16,6 @@ const Home = () => {
         },
         {
             id: 2,
-            name: "Premium Denim Jeans",
-            category: "Men's Collection",
-            price: 1299,
-            oldPrice: 1499,
-            discount: "-15%",
-            image: "/images/menjeans1.png"
-        },
-        {
-            id: 3,
             name: "Elegant Summer Dress",
             category: "Women's Collection",
             price: 1499,
@@ -33,13 +24,22 @@ const Home = () => {
             image: "/images/dress.png"
         },
         {
+            id: 3,
+            name: "Men's Classic Minimalist Watch",
+            category: "Accessories",
+            price: 1299,
+            oldPrice: 1499,
+            discount: "-15%",
+            image: "/images/homewatch.png"
+        },
+        {
             id: 4,
-            name: "Classic Casual Sneakers",
-            category: "Footwear Collection",
-            price: 1799,
-            oldPrice: 1999,
-            discount: "-10%",
-            image: "/images/shoes.png"
+            name: "Premium Brown & White Sneakers",
+            category: "Shoes",
+            price: 1899,
+            oldPrice: 2299,
+            discount: "-17%",
+            image: "/images/menshoes1.png"
         }
     ];
 
@@ -50,8 +50,16 @@ const Home = () => {
     }
 
     const openWomen = () => {
-            navigate('/women')
-        }
+        navigate('/women')
+    }
+
+    const openAccessories = ()=> {
+        navigate('/accessories')
+    }
+
+    const openShoes = ()=> {
+        navigate('/shoes')
+    }
 
     return (
         <div className="home">
@@ -60,12 +68,11 @@ const Home = () => {
             <section className="hero-section">
 
                 <div className="hero-content">
-                    <p>H&B Fashion</p>
+                    <p>H&B Fashion Collection</p>
 
                     <h1>
-                        <p className='para1'>NEW COLLECTION</p>
                         Fashion <br />
-                        For Everyone
+                        <span>For Everyone</span>
                     </h1>
 
                     {/* <span>
@@ -110,15 +117,15 @@ const Home = () => {
                         <img src="\images\acceesories.png" alt="Accessories" />
                         <div className="category-content">
                             <h3>Accessories</h3>
-                            <button>SHOP NOW</button>
+                            <button onClick={openAccessories}>SHOP NOW</button>
                         </div>
                     </div>
 
                     <div className="category-card">
                         <img src="\images\shoes.png" alt="Footwear" />
                         <div className="category-content">
-                            <h3>Footwear</h3>
-                            <button>SHOP NOW</button>
+                            <h3>Shoes</h3>
+                            <button onClick={openShoes}>SHOP NOW</button>
                         </div>
                     </div>
 

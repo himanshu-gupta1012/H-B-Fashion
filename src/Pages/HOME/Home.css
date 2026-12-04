@@ -14,11 +14,10 @@
 
     background:
         linear-gradient(
-            to right,
-            rgba(0, 0, 0, 0.65),
-            rgba(0, 0, 0, 0.1)
-        ),
-        url('/images/fashion-banner.jpeg');
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ),
+    url('/images/fashion-banner.jpeg');
 
     background-size: 100% 100%;
     background-position: center top;
@@ -31,9 +30,11 @@
 }
 
 .hero-content > p:first-child {
+    display: inline-block;
     font-size: 13px;
     letter-spacing: 3px;
-    margin-bottom: 12px;
+    font-weight: 600;
+    margin-bottom: 18px;
 }
 
 .hero-content .para,
@@ -51,21 +52,24 @@
 }
 
 .hero-content span {
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 55px;
+    line-height: 1.15;
+    margin: 15px 0;
+    font-weight: 700;
+    color: #c9a77c;
 }
 
 .hero-content button {
-    /* display: block; */
     margin-top: 22px;
     padding: 13px 25px;
-    background: #b18a55;
+    background: #c9a77c;
     border: none;
     cursor: pointer;
     font-weight: 600;
     color: white;
     letter-spacing: 1px;
     transition: 0.3s;
+    border-radius: 5px;
 }
 
 .hero-content button:hover {
@@ -114,7 +118,7 @@
     position: absolute;
     inset: 0;
     background: rgba(0, 0, 0, 0.18);
-    z-index: 1;
+    /* z-index: 1; */
     pointer-events: none;
 }
 
@@ -134,26 +138,36 @@
     position: absolute;
     bottom: 25px;
     left: 20px;
-    color: white;
+    /* color: white; */
     z-index: 0;
 }
 
 .category-content h3 {
     font-size: 25px;
     margin-bottom: 12px;
-    color: black;
+    color: white;
     font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
 .category-content button {
     padding: 10px 20px;
-    background: black;
+    /* background: linear-gradient(135deg, #c9a77c, #e6c99f, #a88962); */
+    background-color: #222;
     color: white;
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.35);
     cursor: pointer;
     border-radius: 5px;
     font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     transition: 0.3s;
+}
+
+.category-content button:hover {
+    background: linear-gradient(135deg, #e6c99f, #c9a77c, #a88962);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(201, 167, 124, 0.45);
 }
 
 /* Home product grid */
@@ -174,7 +188,7 @@
 
 @media (max-width: 600px) {
     .hero-section {
-        min-height: 420px;
+        min-height: 360px;
         padding: 40px 6%;
         background-size: 100% 100%;
         background-position: center top;
